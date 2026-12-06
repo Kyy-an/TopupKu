@@ -1,0 +1,26 @@
+[
+    {
+        "name": "user_id",
+        "label": "User ID",
+        "placeholder": "Masukkan User ID",
+        "type": "text",
+        "required": true,
+        "min": 5,
+        "max": 15,
+        "rules": ["required", "numeric", "digits_between:5,15"],
+        "options": [],
+        "help_text": "Masukkan ID akun Mobile Legends."
+    },
+    {
+        "name": "server",
+        "label": "Zone ID",
+        "placeholder": "Masukkan Zone ID",
+        "type": "text",
+        "required": true,
+        "min": 3,
+        "max": 5,
+        "rules": ["required", "numeric", "digits_between:3,5"],
+        "options": [],
+        "help_text": "Masukkan Zone ID akun."
+    }
+]
